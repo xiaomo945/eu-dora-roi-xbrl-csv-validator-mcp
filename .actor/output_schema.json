@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "EU DORA RoI xBRL-CSV Validation Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "DORA Validation Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

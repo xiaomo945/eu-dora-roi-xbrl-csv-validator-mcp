@@ -1,0 +1,21 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "currency": "USD",
+  "events": {
+    "actor-start": {
+      "eventTitle": "Actor run or MCP session startup",
+      "eventDescription": "Charged once per Actor execution or MCP server initialization.",
+      "eventPriceUsd": 0.0005
+    },
+    "dora-roi-structure-validate": {
+      "eventTitle": "EU DORA xBRL-CSV Structure & Syntax Audit (Error 103/701/702/714/808/809)",
+      "eventDescription": "Validates reports.json taxonomy pointers, parameters.csv LEI entityID format, FilingIndicators.csv completeness, trailing commas, and lowercase DPM columns.",
+      "eventPriceUsd": 0.005
+    },
+    "dora-roi-fk-integrity-audit": {
+      "eventTitle": "EU DORA Cross-Table Foreign Key Graph Check (Error 805/807)",
+      "eventDescription": "Builds an in-memory relational graph across b_01.02, b_01.03, b_02.01, b_02.02, b_03.0x, and b_05.01/b_05.02 to catch orphaned contract and ICT provider keys.",
+      "eventPriceUsd": 0.005
+    }
+  }
+}

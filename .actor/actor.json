@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-dora-roi-xbrl-csv-validator-mcp",
+  "title": "EU DORA RoI xBRL-CSV Validator & EBA Error 103/701/805/808 Interceptor (MCP Server)",
+  "description": "Zero-Playwright Apify Pay-Per-Event & MCP Server for EU DORA Register of Information (RoI) xBRL-CSV packages: detects EBA rejection errors 103, 701, 702, 714, 805, 807, 808, and 809 before NCA portal upload.",
+  "version": "1.0",
+  "dockerfile": "../Dockerfile",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "payPerEvent": "./pay_per_event.json",
+  "mcpReady": true,
+  "defaultRunOptions": {
+    "memoryMbytes": 512,
+    "timeoutSecs": 180
+  },
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "EU DORA RoI xBRL-CSV Validation Results",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": ["mode", "verdict", "ebaErrorCodesTriggered", "tablesChecked", "foreignKeysChecked", "findings"]
+          }
+        }
+      }
+    }
+  }
+}
