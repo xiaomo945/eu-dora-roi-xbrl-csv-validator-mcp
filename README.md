@@ -1,5 +1,9 @@
 # EU DORA RoI xBRL-CSV Validator (Pay-Per-Event + MCP Server)
 
+[![Glama MCP Server](https://glama.ai/mcp/servers/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp/badges/score.svg)](https://glama.ai/mcp/servers/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp)
+
+> 🔍 **Glama MCP Listing & Inspector**: Browse tool schemas, inspect quality checks, or test live via [Glama MCP Inspector](https://glama.ai/mcp/inspector) on [https://glama.ai/mcp/servers/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp](https://glama.ai/mcp/servers/xiaomo945/eu-dora-roi-xbrl-csv-validator-mcp).
+
 Zero-Playwright deterministic validator for **EU Digital Operational Resilience Act (DORA)** Register of Information (`xBRL-CSV`) reporting packages prior to EBA / National Competent Authority (NCA) submission.
 
 - ⚡ **Validate DORA RoI xBRL-CSV Packages in 60s (Free Zero-Upload Sandbox)**: [DORA RoI Validator (`tryouraitools.com`)](https://tryouraitools.com/tools/dora-roi-validator/) · [Compliance Hub (`/kit/`)](https://tryouraitools.com/kit/)
