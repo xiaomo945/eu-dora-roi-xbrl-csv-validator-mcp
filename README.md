@@ -2,8 +2,8 @@
 
 Zero-Playwright deterministic validator for **EU Digital Operational Resilience Act (DORA)** Register of Information (`xBRL-CSV`) reporting packages prior to EBA / National Competent Authority (NCA) submission.
 
-- **Free Browser & Developer Hub**: [TryOurAITools Compliance & Security Hub](https://tryouraitools.com/kit/)
-- **Offline DORA & All-Access B2B Pro Suite (One-Time License)**: [BP1 All-Access B2B Suite ($149 Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit ($99 Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+- ⚡ **Validate DORA RoI xBRL-CSV Packages in 60s (Free Zero-Upload Sandbox)**: [DORA RoI Validator (`tryouraitools.com`)](https://tryouraitools.com/tools/dora-roi-validator/) · [Compliance Hub (`/kit/`)](https://tryouraitools.com/kit/)
+- 🔑 **Offline DORA Auto-Patch & Pro Suite (One-Time Commercial License)**: [**Buy `DR1` Pro (`$89` Creem)**](https://www.creem.io/product/prod_2Apu7R06Y8hHMu5RfypAgT) · [**Buy `BP1` All-Access Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit (`$99` Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
 
 ## Intercepted EBA Rejection Codes
 
