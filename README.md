@@ -2,6 +2,9 @@
 
 Zero-Playwright deterministic validator for **EU Digital Operational Resilience Act (DORA)** Register of Information (`xBRL-CSV`) reporting packages prior to EBA / National Competent Authority (NCA) submission.
 
+- **Free Browser & Developer Hub**: [TryOurAITools Compliance & Security Hub](https://tryouraitools.com/kit/)
+- **Offline DORA & All-Access B2B Pro Suite (One-Time License)**: [BP1 All-Access B2B Suite ($149 Creem)](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit ($99 Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+
 ## Intercepted EBA Rejection Codes
 
 - **Error `103`**: Missing or malformed `reports.json` `xbrl-csv` documentType / EBA DORA taxonomy URI.
