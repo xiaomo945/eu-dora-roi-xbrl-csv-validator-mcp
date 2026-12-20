@@ -6,8 +6,8 @@
 
 Zero-Playwright deterministic validator for **EU Digital Operational Resilience Act (DORA)** Register of Information (`xBRL-CSV`) reporting packages prior to EBA / National Competent Authority (NCA) submission.
 
-- ⚡ **Validate DORA RoI xBRL-CSV Packages in 60s (Free Zero-Upload Sandbox)**: [DORA RoI Validator (`tryouraitools.com`)](https://tryouraitools.com/tools/dora-roi-validator/) · [Compliance Hub (`/kit/`)](https://tryouraitools.com/kit/)
-- 🔑 **Offline DORA Auto-Patch & Pro Suite (One-Time Commercial License)**: [**Buy `DR1` Pro (`$89` Creem)**](https://www.creem.io/product/prod_2Apu7R06Y8hHMu5RfypAgT) · [**EU DORA RoI xBRL-CSV Pre-Flight Kit (`$89` Gumroad)**](https://9062378722276.gumroad.com/l/2027-eu-dora-roi-xbrl-csv-preflight-kit) · [**Buy `BP1` All-Access Suite (`$149` Creem)**](https://www.creem.io/product/prod_4IW32tBICwiOF5P6j1QdEG) · [Enterprise Agentic Ops & MCP Security Kit (`$99` Gumroad)](https://9062378722276.gumroad.com/l/enterprise-agentic-ops-mcp-security-kit)
+- **Try the free browser precheck:** [Open the DORA RoI Validator](https://tryouraitools.com/tools/dora-roi-validator/) and load a built-in example to see how validation findings are reported before opening your own ZIP.
+- **DR1 Pro · $89 one-time:** [Open the standalone purchase option](https://tryouraitools.com/tools/dora-roi-validator/#pro-upgrade) for the offline ZIP repair and readiness-report features. The precheck supports filing preparation; it does not guarantee acceptance by a competent authority.
 
 ## Intercepted EBA Rejection Codes
 
@@ -24,5 +24,3 @@ Zero-Playwright deterministic validator for **EU Digital Operational Resilience 
 | `actor-start` | Actor run or MCP initialization | `$0.0005` |
 | `dora-roi-structure-validate` | Structure, parameters, indicators & CSV syntax | `$0.005` |
 | `dora-roi-fk-integrity-audit` | Cross-table foreign key relational graph | `$0.005` |
-
-Need offline ZIP auto-patching and signed QSA/DORA readiness PDFs? Visit <https://tryouraitools.com/kit/>.
