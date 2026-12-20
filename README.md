@@ -9,6 +9,10 @@ Zero-Playwright deterministic validator for **EU Digital Operational Resilience 
 - **Try the free browser precheck:** [Open the DORA RoI Validator](https://tryouraitools.com/tools/dora-roi-validator/) and load a built-in example to see how validation findings are reported before opening your own ZIP.
 - **DR1 Pro · $89 one-time:** [Open the standalone purchase option](https://tryouraitools.com/tools/dora-roi-validator/#pro-upgrade) for the offline ZIP repair and readiness-report features. The precheck supports filing preparation; it does not guarantee acceptance by a competent authority.
 
+## Already purchased DR1?
+
+Return to the [DORAVault activation section](https://tryouraitools.com/tools/dora-roi-validator/#pro-upgrade). It accepts your DR1 license key or the Creem checkout ID associated with your paid order. If you cannot locate either, contact the support address shown on the product page with your order reference. Keep license keys and bank files out of public issues and do not make another purchase to recover access.
+
 ## Intercepted EBA Rejection Codes
 
 - **Error `103`**: Missing or malformed `reports.json` `xbrl-csv` documentType / EBA DORA taxonomy URI.
